@@ -1,1 +1,3 @@
-Welcome to the vim-settings wiki!
+* statusline
+
+> set statusline=%m%F\ \ [%{&encoding}][%{&fileformat}]%y\ \ %l/%L\<%c>\ \ %P
