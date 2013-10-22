@@ -18,7 +18,10 @@ NeoBundle 'rhysd/clever-f.vim'
 ```vim
 let g:clever_f_ignore_case = 1
 let g:clever_f_use_migemo = 1
-
 ```
 
+* white space tailing
+```vimd
+autocmd FileType c,cpp,java,php autocmd BufWritePre <buffer> :%s/\s\+$//e
+```
 
