@@ -117,6 +117,12 @@ if !has('win32')
 
   let g:neocomplete_auto_completion_start_length = 3
 
+  augroup MyNeocompleteUnlocker
+    autocmd!
+    autocmd FileType gitcommit autocmd BufEnter * :NeoCompleteLock
+    autocmd FileType gitcommit autocmd BufLeave * :NeoCompleteUnlock
+  augroup END
+
 endif
 
 ```
