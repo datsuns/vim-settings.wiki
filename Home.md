@@ -119,8 +119,8 @@ if !has('win32')
 
   augroup MyNeocompleteUnlocker
     autocmd!
-    autocmd FileType gitcommit autocmd BufEnter * :NeoCompleteLock
-    autocmd FileType gitcommit autocmd BufLeave * :NeoCompleteUnlock
+    autocmd FileType gitcommit autocmd BufEnter *.git/COMMIT_EDITMSG :NeoCompleteLock
+    autocmd FileType gitcommit autocmd BufLeave *.git/COMMIT_EDITMSG :NeoCompleteUnlock
   augroup END
 
 endif
