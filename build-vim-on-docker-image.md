@@ -4,10 +4,7 @@
 FROM ubuntu:22.04 AS setup
 
 RUN     apt update && apt install -y sudo git gcc make libncursesw5-dev
-
-#RUN     git clone https://github.com/vim/vim.git /tmp/vim
-COPY    resource/vim  /tmp/vim
-
+RUN     git clone https://github.com/vim/vim.git /tmp/vim
 WORKDIR /tmp/vim
 RUN     ./configure
 RUN     make -j 8
