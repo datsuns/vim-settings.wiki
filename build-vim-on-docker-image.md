@@ -1,3 +1,4 @@
+```dockerfile
 #----------------------------------
 # 669MB
 FROM ubuntu:22.04 AS setup
@@ -30,3 +31,4 @@ COPY --from=0 /usr/local/share/man/man1/* /usr/local/share/man/man1/
 COPY --from=0 /usr/local/share/man/ja/*   /usr/local/share/man/ja/
 
 CMD echo 'Hello docker world!2'
+```
